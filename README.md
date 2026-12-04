@@ -9,19 +9,19 @@ I’m fascinated by the systems beneath the surface — the processes, decisions
 **Languages & Core Technologies**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,js&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,js&theme=light" />
 </p>
 
 **AI / Machine Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,huggingface&theme=light" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=light" />
 </p>
 
 **Backend & Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,react,nextjs,streamlit&theme=light" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,streamlit&theme=light" />
 </p>
 
 **Databases, Cloud & Infrastructure**
@@ -33,12 +33,12 @@ I’m fascinated by the systems beneath the surface — the processes, decisions
 **Tools & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman&theme=light" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=light" />
 </p>
 
 **Additional Technologies**
 
-`SQL` · `OpenSearch` · `BigQuery` · `Browser Use` · `Playwright` · `YOLO` · `LangChain` · `LangGraph`
+`SQL` · `BigQuery` · `Browser Use` · `Playwright` · `LangChain` · `LangGraph`
 
 ### Experience
 
